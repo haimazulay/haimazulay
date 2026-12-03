@@ -23,9 +23,9 @@
 
 ### Tools I work with
 
-**CI/CD:** Jenkins · Azure DevOps · GitHub Actions · ArgoCD · Git
-**Containers & cloud:** Docker · Kubernetes · Azure · Ansible · Linux
-**Observability:** Prometheus · Grafana · Dynatrace · Coralogix · Elasticsearch
-**Code & automation:** Python · C# / .NET · Bash · PowerShell · Selenium · REST API testing
-**Data & messaging:** SQL · MongoDB · Redis · RabbitMQ
-**AI:** Claude / Gemini APIs · MCP servers · AI agents in production
+- **CI/CD:** Jenkins · Azure DevOps · GitHub Actions · ArgoCD · Git
+- **Containers & cloud:** Docker · Kubernetes · Azure · Ansible · Linux
+- **Observability:** Prometheus · Grafana · Dynatrace · Coralogix · Elasticsearch
+- **Code & automation:** Python · C# / .NET · Bash · PowerShell · Selenium · REST API testing
+- **Data & messaging:** SQL · MongoDB · Redis · RabbitMQ
+- **AI:** Claude / Gemini APIs · MCP servers · AI agents in production
